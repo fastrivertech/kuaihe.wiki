@@ -19,15 +19,15 @@
 3. 促成在相城建立中美院士研发中心
 4. 促成清华大学、长沙科大、湘雅医学院等大学与相城的合作
  
-详见各产品和服务和合作项目《产品计划和顶层设计》。
+详见各产品和服务和合作项目《产品计划和顶层设计》
 
 **研发和工作环境**
-* AWS
-* Github
-* On-Premise Confluence
-* On-Premise Jira/Agile
-* 阿里Ali Enterprise Email
-* zoom.cn Video Conference
+1. AWS
+2. Github
+3. On-Premise Confluence
+4. On-Premise Jira/Agile
+5. 阿里Ali Enterprise Email
+6. zoom.cn Video Conference
 
 
 
