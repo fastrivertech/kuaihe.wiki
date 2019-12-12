@@ -5,8 +5,8 @@
 * 研发医疗健康大数据网关/医疗健康大数据接口引擎
 * 研发医疗健康大数据治理
 * 开拓美国大数据SPLICE MACHINE及大数据机器在国内的市场
-  \nEROCODE是国内的挑战：http://www.zerocode.com.cn/index.html
-  \n潜在合作企业：上海新环科技有限公司 http://4581994.71ab.com/index.php
+  ##EROCODE是国内的挑战：http://www.zerocode.com.cn/index.html
+  ##潜在合作企业：上海新环科技有限公司 http://4581994.71ab.com/index.php
 * 开拓美国AEGIS FHIR 测试系统在国内的市场
   合作对象：卫健委协会和HL7中国
 * 开拓美国其它企业产品在国内的市场
