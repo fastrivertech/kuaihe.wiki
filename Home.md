@@ -14,6 +14,18 @@
 * 促成建立中美院士研发中心
 * 促成清华大学和长沙科大等大学的合作
  
+详见各产品和服务和合作项目《产品计划和顶层设计》。
+
+**研发和工作环境***
+* AWS
+* Github
+* On-Premise Confluence
+* On-Premise Jira/Agile
+* 阿里Ali Enterprise Email
+
+
+
+
 
 
 
