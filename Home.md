@@ -1,7 +1,7 @@
 # 快河科技有限公司（苏州）主要产品和业务
 
-美国研发中心：http://fastrivertech.com/ \n
-上海研发中心：http://kuaihetech.com/
+* 美国研发中心：http://fastrivertech.com/
+* 上海研发中心：http://kuaihetech.com/
 
 **产品和服务**
 1. 医疗健康大数据库
