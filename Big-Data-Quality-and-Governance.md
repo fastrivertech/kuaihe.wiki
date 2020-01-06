@@ -10,18 +10,17 @@
 * Pricing     
 
 ### Fast River DQ/DG 2.0 (6 months)
-* Cloud 
+* Cloud  
 * UI
 * AI
 
 ### Fast River DQ/DG 3.0 (6 months)
 * Support Spark and HDFS
-* Machine Learning
+* Support Machine Learning
 * API
 * Terminology Support
 * Addressing
 * More Advanced Features
  
-
 
 
