@@ -15,7 +15,9 @@
 * AI
 
 ### Fast River DQ/DG 3.0 (6 months)
-* Advanced Features
+* Support Spark and HDFS
+* Machine Learning
+* More Advanced Features
  
 
 
