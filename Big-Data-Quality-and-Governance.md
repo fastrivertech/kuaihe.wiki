@@ -1,7 +1,8 @@
 ### DQ/DG Overview
 
-![image](images/data-quality-dimensions.jpg)
-![image](https://github.com/fastrivertech/kuaihe/trunk/images/data-quality-dimensions.jpg)
+![image](https://github.com/fastrivertech/kuaihe/blob/trunk/images/data-quality-dimensions.jpg)
+
+![Integration with FHIR and EMPI](https://github.com/fastrivertech/fhir-mpi/blob/master/images/fhir-empi-integrated.jpeg)
 
 ### DQ/DG Market
 
