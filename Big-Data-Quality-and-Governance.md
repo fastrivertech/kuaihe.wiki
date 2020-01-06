@@ -43,6 +43,8 @@ Lifecycle of Data Quality
 * Datattoo
 * Cloudera Enterprise
 * Datum
+* [国外顶级数据治理平台](https://cloud.tencent.com/developer/news/357288)
+* [微软收购BlueTalon](http://www.cniteyes.com/archives/35289)
 
 ### Master Data Management Vendors
 * Informatica MDM
