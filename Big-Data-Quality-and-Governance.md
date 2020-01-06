@@ -78,6 +78,9 @@ Lifecycle of Data Quality
 * [数据管理能力成熟度评估模型](http://www.cesi.cn/201905/5107.html)
 * [2015-2025年中国大数据管理平台行业市场需求预测及未来发展趋势报告](https://www.chyxx.com/research/201904/734469.html)
 * [2020-2025年中国数据治理行业市场调查研究及发展前景预测报告](http://www.china1baogao.com/report/20181228/6689627.html)
+* [关于大数据治理的研究与分析](https://www.yonghongtech.com/plus/view.php?aid=15720)
+* [李伟：做好数据治理 更快更好地推进数字化转型](http://www.xinhuanet.com/fortune/2019-12/02/c_1125298138.htm)
+* [国内外数据治理研究进展：内涵、要素、模型与框架](http://www.cssn.cn/glx_tsqbx/201806/t20180625_4395879.shtml)
 
 ### 中国数据治理企业
 * 明略数据
