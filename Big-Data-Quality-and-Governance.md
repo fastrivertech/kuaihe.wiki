@@ -17,6 +17,9 @@
 ### Fast River DQ/DG 3.0 (6 months)
 * Support Spark and HDFS
 * Machine Learning
+* API
+* Terminology Support
+* Addressing
 * More Advanced Features
  
 
