@@ -5,12 +5,12 @@
 * Upgrade to NetBeans 11.2 and Java 13
 * Testing
 * Templates
-* User Manual 
-* Marketing Materials 
+* User Manual
+* Marketing Materials
 * Pricing     
 
 ### Fast River DQ/DG 2.0 (6 months)
-* Cloud  
+* Cloud
 * UI
 * AI
 
@@ -22,5 +22,3 @@
 * Addressing
 * More Advanced Features
  
-
-
