@@ -1,5 +1,7 @@
 ### DQ/DG Overview
 
+
+
 ### DQ/DG Market
 
 ### Data Quality Vendors
