@@ -1,6 +1,5 @@
 #  Fast River DQ/DG Dev Plan
 
-
 ### Fast River DQ 1.0 (2 months)
 * ReBranding
 * Upgrade to NetBeans 11.2 and Java 13
