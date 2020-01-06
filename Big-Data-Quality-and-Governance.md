@@ -1,9 +1,10 @@
 ### DQ/DG Overview
+Dimensions of Data Quality
 ![Dimensions of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-dimensions.jpg)
-
-![Dimensions of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-steps.png)
-
-![Dimensions of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-lifecycle.png)
+Steps of Data Quality
+![Steps of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-steps.png)
+Lifecycle of Data Quality
+![Lifecycle of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-lifecycle.png)
 
 ### DQ/DG Market
 
