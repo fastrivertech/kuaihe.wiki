@@ -73,6 +73,12 @@ Lifecycle of Data Quality
 * Teradata
 * VisionWare
 
+### Patient Matching
+[Health Care's Patient Matching Challenge](https://www.fortherecordmag.com/archives/1115p14.shtml)
+[Why Patient Matching Is a Challenge: Research on Master Patient Index (MPI) Data Discrepancies in Key Identifying Fields](https://www.researchgate.net/publication/317087465_Why_Patient_Matching_Is_a_Challenge_Research_on_Master_Patient_Index_MPI_Data_Discrepancies_in_Key_Identifying_Fields)
+[Cloud-based master patient index could offer patient-matching relief](http://www.healthcareitnews.com/news/cloud-based-master-patient-index-could-offer-patient-matching-relief)
+[Enterprise master patient Index](http://dapasoft.com/enterprise-master-patient-index/)
+
 ### Open Source Data Quality Vendors
 * Talend
 * Pentaho
