@@ -20,3 +20,5 @@ Lifecycle of Data Quality
 
 ### Meetings and Conferences
 
+### Machine Learning for Data Quality
+[Talend Using Machine Learning for Data Quality](https://www.talend.com/blog/2017/03/20/machine-learning-impact-data-quality-matching-transfered/)
