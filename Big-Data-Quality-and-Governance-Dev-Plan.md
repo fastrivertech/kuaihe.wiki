@@ -21,4 +21,9 @@
 * Terminology Support
 * Addressing
 * More Advanced Features
- 
+
+### Sun Microsystems MDM  
+* [Sun Master Data Management Suite Primer](https://docs.oracle.com/cd/E19509-01/820-5699/index.html)
+* [Mural MDM](https://github.com/mural-mdm)
+* [iOpen Master Person Data Management (MPDM)](https://www.hingx.org/Share/Details/541)
+* [iOpen Master Person Data Management (MPDM)](https://slideplayer.com/slide/4559781/)
