@@ -27,3 +27,4 @@
 * [Mural MDM](https://github.com/mural-mdm)
 * [iOpen Master Person Data Management (MPDM)](https://www.hingx.org/Share/Details/541)
 * [iOpen Master Person Data Management (MPDM)](https://slideplayer.com/slide/4559781/)
+* [Oracle Healthcare Master Person Index](https://docs.oracle.com/cd/E72226_02/index.htm)
