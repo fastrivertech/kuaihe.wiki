@@ -1,6 +1,6 @@
 ### DQ/DG Overview
 
-
+[[https://github.com/fastrivertech/kuaihe/trunk/images/data-quality-dimensions.jpg]]
 
 ### DQ/DG Market
 
@@ -12,7 +12,7 @@
 
 ### Open Source Data Quality Vendors
 
-### 中国数据治理企业
+### 中国数据治理市场和企业
 
 ### Meetings and Conferences
 
