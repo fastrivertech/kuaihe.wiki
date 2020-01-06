@@ -9,12 +9,70 @@ Lifecycle of Data Quality
 ### DQ/DG Market
 
 ### Data Quality Vendors
+* IBM InfoSphere
+* Informatica
+* Oracle EDQ
+* SAP Data Hub
+* SAS Data Quality Desktop
+* Syncsoft
+* Talend
+* Experian
+* Pitney Bowes
+* Ataccama
+* MIOsoft
+* BackOffice Associates
+* Innovative Systems
+* RedPoint Global
+* Infosolve Technologies OpenDQ
+* Trillium Software
+* Astera
+* Data Ladder
+* Cloudingo
 
 ### Data Governance Vendors
+* Erwin
+* OvalEdge
+* Truedat
+* Collibra
+* IBM Data Governance
+* Talend
+* Informatica
+* Alteryx
+* A.K.A
+* Clearswift Information Governance Server
+* Datattoo
+* Cloudera Enterprise
+* Datum
 
 ### Master Data Management Vendors
+* Informatica MDM
+* Orchestra Networks EBX
+* SAP Master Data Governance
+* IBM MDM Solutions
+* Reltio Cloud
+* TIBCO MDM
+* Riversand MDM
+* Stibo Systems Master Data Management
+* Profisee
+* Enterworks
+* AllSight
+* Ataccama
+* Dell Boomi
+* Information Builders Omni-Gen
+* Magnitude MDM (Kalido)
+* Oracle DRM
+* Software AG
+* Talend
+* Teradata
+* VisionWare
 
 ### Open Source Data Quality Vendors
+* Talend
+* Pentaho
+* SpagoBI
+* [DataCleaner](https://datacleaner.github.io/)
+* [Open Source Data Quality and Profiling](https://sourceforge.net/projects/dataquality/)
+* [Google Refine 2.0](https://www.dataqualitypro.com/google-refine-2-0-open-source-data-quality-data-integration-tool/)
 
 ### 中国数据治理市场和企业
 
