@@ -19,6 +19,8 @@ Lifecycle of Data Quality
 ### 中国数据治理市场和企业
 
 ### Meetings and Conferences
+[MDM & Data Governance Summit By The MDM Institute](http://www.tcdii.com/)
+[数据质量管理国际峰会 (2019第三届)](http://www.dqmis.com/2019/)
 
 ### Machine Learning for Data Quality
 * [Using Machine Learning for Data Quality By Talend](https://www.talend.com/blog/2017/03/20/machine-learning-impact-data-quality-matching-transfered/)
