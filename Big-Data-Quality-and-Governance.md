@@ -1,7 +1,5 @@
 ### DQ/DG Overview
-
-[[https://github.com/fastrivertech/kuaihe/trunk/images/data-quality-dimensions.jpg|alt=octocat]]
-
+![image](https://github.com/fastrivertech/kuaihe/trunk/images/data-quality-dimensions.jpg)
 ### DQ/DG Market
 
 ### Data Quality Vendors
