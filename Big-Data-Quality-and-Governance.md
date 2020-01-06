@@ -7,8 +7,12 @@ Lifecycle of Data Quality
 ![Lifecycle of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-lifecycle.png)
 
 ### DQ/DG Market
+* [Data Quality Tools Market](https://www.gartner.com/reviews/market/data-quality-tools)
+* [Data Cleansing](https://www.trustradius.com/data-cleansing)
 
 ### Data Quality Vendors
+* [Top Data Quality Tools](https://www.datamation.com/big-data/10-top-data-quality-tools.html)
+* [Gartner Data Quality Tools](https://www.gartner.com/en/information-technology/glossary/data-quality-tools)
 * IBM InfoSphere
 * Informatica
 * Oracle EDQ
