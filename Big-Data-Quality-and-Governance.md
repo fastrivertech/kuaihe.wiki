@@ -30,6 +30,7 @@ Lifecycle of Data Quality
 * Cloudingo
 
 ### Data Governance Vendors
+* [Best Data Governance Tools](https://www.softwaretestinghelp.com/data-governance-tools/)
 * Erwin
 * OvalEdge
 * Truedat
@@ -43,7 +44,6 @@ Lifecycle of Data Quality
 * Datattoo
 * Cloudera Enterprise
 * Datum
-* [Best Data Governance Tools](https://www.softwaretestinghelp.com/data-governance-tools/)
 * [国外顶级数据治理平台](https://cloud.tencent.com/developer/news/357288)
 * [微软收购BlueTalon](http://www.cniteyes.com/archives/35289)
 
