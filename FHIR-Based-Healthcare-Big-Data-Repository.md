@@ -1,5 +1,5 @@
 ### FHIR Based Healthcare Big Data Repository/基于标准的医疗健康大数据库
-* The goal to replace HDR and OHF
+* To Replace HDR and OHF
 * FHIR Healthcare Relational and Optional Data Model
 * FHIR API
 * FHIR Streaming-Enabled
@@ -10,7 +10,9 @@
 * CDA API
 * Audit and Log
 * Big Data / HDFS Support
-* Data Stewardship UI    
+* Data Stewardship UI
+* Load
+* Standardization and Normalization-Enabled    
  
  
 
