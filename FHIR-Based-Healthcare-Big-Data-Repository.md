@@ -1,4 +1,12 @@
-基于标准的医疗健康大数据库
+### FHIR Based Healthcare Big Data Repository/基于标准的医疗健康大数据库
+* The goal to replace HDR and OHF
+* FHIR Healthcare Data Model
+* FHIR API
+* Streaming-enabled
+* DataLake-enabled 
+
+
+
 
 
 
