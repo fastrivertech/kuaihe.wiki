@@ -22,7 +22,7 @@
 ### Initial Architecture and Data Flow
 
 ![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png)
-<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png"  width="256" height="512">
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png"  width="512" height="256">
 
 ![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png)
 
