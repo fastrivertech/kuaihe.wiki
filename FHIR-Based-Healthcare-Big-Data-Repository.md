@@ -21,16 +21,15 @@
 
 ### Initial Architecture and Data Flow
 
-![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png)
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png" align="left" width="1024" height="256">
 
-![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png)
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png" align="left" width="1024" height="256">
 
-![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png)
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png" align="left" width="1024" height="256">
 
-![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png)
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png" align="left" width="1024" height="256">
 
-![Architecture Diagram|256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png)
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png" align="left" width="1024" height="256">
     
 ### References
 * [HL7 FHIR](https://www.hl7.org/fhir/index.html)
