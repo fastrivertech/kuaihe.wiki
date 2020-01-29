@@ -23,13 +23,13 @@
 
 ![Architecture Diagram | 256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png)
 
-![Architecture Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png)
+![Architecture Diagram | 256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png)
 
-![Architecture Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png)
+![Architecture Diagram | 256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png)
 
-![Architecture Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png)
+![Architecture Diagram | 256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png)
 
-![Architecture Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png)
+![Architecture Diagram | 256x128](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png)
     
 ### References
 * [HL7 FHIR](https://www.hl7.org/fhir/index.html)
