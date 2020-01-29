@@ -13,7 +13,18 @@
 * Installer
 
 ### FHIR Based Healthcare Big Data Repository 2.0 Dev Plan (6 months)
+* CDA API
+* Data Stewardship API
+* Audit and Log
+* ETS
 
 ### FHIR Based Healthcare Big Data Repository 3.0 Dev Plan (6 months)
+* Loader
+* DataLake-Enabled
+* Streaming-Enabled
+* Standardization and Normalization-Enabled
 
 ### FHIR Based Healthcare Big Data Repository 4.0 Dev Plan (6 months)
+* Cloud and On-Premise Mode
+* Multitenancy-Enabled
+* ...
