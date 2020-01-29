@@ -6,3 +6,6 @@
 
 * Multi-Rack
 Up to 18 hosts
+
+### Fast River Big Data Appliance Archiecture
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/big-data-appliance-architecture.png" align="left" width="1024" height="512">
