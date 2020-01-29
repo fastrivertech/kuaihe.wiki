@@ -11,7 +11,7 @@
 * Audit and Log
 * Big Data / HDFS Support
 * Data Stewardship UI
-* Load
+* Loader
 * Standardization and Normalization-Enabled    
  
  
