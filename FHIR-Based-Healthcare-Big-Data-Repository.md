@@ -25,15 +25,16 @@
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png" align="left" width="1024" height="256">
 
 ## FHIR Block Diagram
-<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png" align="left" width="1024" height="256">
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png" align="left" width="1024" height="512">
 
 ## Big Data Base Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png" align="left" width="1024" height="512">
 
 ## Streaming Architecture Diagram
-<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png" align="left" width="1024" height="256">
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-5.png" align="left" width="1024" height="512">
 
-<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png" align="left" width="1024" height="256">
+## Schema Diagram
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png" align="left" width="1024" height="512">
     
 ### References
 * [HL7 FHIR](https://www.hl7.org/fhir/index.html)
