@@ -1,22 +1,23 @@
-### FHIR-Based Healthcare Big Data Repository/基于标准的医疗健康大数据库
-* To Replace HDR and OHF
+### FHIR-Based Healthcare Big Data Repository / 基于标准的医疗健康大数据库
+* To Replace Oracle HDR and OHF
 * FHIR Healthcare Relational and Optional Data Model
 * FHIR API
 * FHIR Streaming-Enabled
 * DataLake-Enabled
 * Multitenancy-Enabled
+* Cloud and On-Premise Mode
 * Client Libraries
 * Terminology Service API and Optional Enterprise Terminology Service (ETS)
 * CDA API
 * Audit and Log
-* Big Data / HDFS Support
-* Data Stewardship UI
-* Loader
 * Standardization and Normalization-Enabled
 * FHIR US Core
 * FHIR China Core
+* Data Stewardship UI
+* Big Data / HDFS Support
+* Loader
+* Package
 * Installer
-* Cloud and On-Premise Mode
 
     
 ### References
