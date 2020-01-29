@@ -1,4 +1,4 @@
-## FHIR-Based Healthcare Big Data Repository / 基于标准的医疗健康大数据库
+# FHIR-Based Healthcare Big Data Repository / 基于标准的医疗健康大数据库
 * To Replace Oracle HDR and OHF
 * FHIR Healthcare Relational and Optional Data Model
 * FHIR API
@@ -19,13 +19,16 @@
 * Package
 * Installer
 
-## Initial Architecture and Data Flow
+# Initial Architecture and Data Flow
 
 ### Data Flow Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png" align="left" width="1024" height="256">
 
-### FHIR Block Diagram
+### Simplified Architecture Block Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png" align="left" width="1024" height="512">
+
+### Detailed Archiecture Block Diagram
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-3.png" align="left" width="1024" height="512">
 
 ### Big Data Base Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-4.png" align="left" width="1024" height="512">
@@ -38,7 +41,7 @@
 
 
  
-## References
+# References
 * [HL7 FHIR](https://www.hl7.org/fhir/index.html)
 * [IBM Watson for Health GxP](https://www.google.com/search?ei=IIowXtr-GJCltQaUiI3oBg&q=IBM+Watson+for+Health+GxP&oq=IBM+Watson+for+Health+GxP&gs_l=psy-ab.12...0.0..41577...0.0..0.0.0.......0......gws-wiz.vJwUoDhyO-o&ved=0ahUKEwjajpS9gqfnAhWQUs0KHRREA20Q4dUDCAs)
 * [Oracle Healthcare Data Repository](https://www.oracle.com/industries/healthcare/data-repository.html)
