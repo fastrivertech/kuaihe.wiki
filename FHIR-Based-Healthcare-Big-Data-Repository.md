@@ -12,7 +12,10 @@
 * Big Data / HDFS Support
 * Data Stewardship UI
 * Loader
-* Standardization and Normalization-Enabled    
+* Standardization and Normalization-Enabled
+* FHIR US Core
+* FHIR China Core
+    
  
  
 
