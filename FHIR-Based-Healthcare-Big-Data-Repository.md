@@ -24,10 +24,10 @@
 ### Data Flow Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-1.png" align="left" width="1024" height="256">
 
-### Simplified Architecture Block Diagram
+### FHIR Server Architecture Block Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-2.png" align="left" width="1024" height="512">
 
-### Detailed Archiecture Block Diagram
+### Platform Archiecture Block Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-3.png" align="left" width="1024" height="512">
 
 ### Big Data Base Diagram
@@ -38,6 +38,9 @@
 
 ### Schema Diagram
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-schema-1.png" align="left" width="1024" height="512">
+
+### FHIR-Based and Streaming-Enabled Big Data Repository Prototype Diagram
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-based-and-streaming-enabled-big-data-repository-demo.jpeg" align="left" width="1024" height="512">
 
 
  
