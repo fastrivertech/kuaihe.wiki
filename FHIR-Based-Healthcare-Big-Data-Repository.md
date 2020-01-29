@@ -20,7 +20,7 @@
 * Installer
 
 ### Initial Architecture and Data Flow
-
+![Architecture Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-arch-3.pdf)
 
     
 ### References
