@@ -5,6 +5,7 @@
 * More Software Features
 * Lower Cost
 
+## Elastic Configurations
 * Starter Rack
 3 host: 1 master node + 2 worker nodes
 
@@ -14,18 +15,18 @@
 * Multi-Rack
 Up to 18 hosts
 
-### Fast River Big Data Appliance Archiecture
+## Fast River Big Data Appliance Archiecture
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/big-data-appliance-architecture.png" align="left" width="1024" height="512">
 
 # Fast River Big Data Appliance Dev Plan
-### Inspur-FastRiver Big Data Appliance 1.0
+## Inspur-FastRiver Big Data Appliance 1.0
 * Cloudera
 * Splice-Machine
 * Splice-Machine Healthcare Samples
 * Oracle Big Data Connectors and SQL
 * Elastic-Configuration  
 
-### Inspur-FastRiver Big Data Appliance 2.0
+## Inspur-FastRiver Big Data Appliance 2.0
 * Inspur-FastRiver Big Data Appliance 1.0
 * Inspur-FastRiver Big Data Appliance Manager (Design and develop)
 * Oracle R Distribution 
@@ -33,7 +34,7 @@ Up to 18 hosts
 * Kafka/Confluent/Grafana
 * ExtraHop
 
-### Inspur-FastRiver Big Data Appliance 3.0
+## Inspur-FastRiver Big Data Appliance 3.0
 * Inspur-FastRiver Big Data Appliance 2.0
 * Multi-purpose Built or Purpose Built or Domain-specific Solutions For different sectors
 * FastRiver FHIR-Based Healthcare Data Repository
