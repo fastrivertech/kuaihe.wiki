@@ -3,7 +3,7 @@
 * Light-weight Interface Engine
 * Cloud/IaaS and On-Premise Mode 
 * **Generate Interface Instance to Run on Target Environment**
-* Streaming Enabled
+* **Streaming Enabled**
 * High Availablity and Scalability
 ###  Design Function
 * Drag and Drop Design UI
