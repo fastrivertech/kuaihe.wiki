@@ -2,7 +2,7 @@ Healthcare Big Data Gateway / 医疗健康大数据网关
 
 * Light-weight Interface Engine
 * Cloud/IaaS and On-Premise Mode 
-* Generate Interface Instance to Run on Target Environment
+* **Generate Interface Instance to Run on Target Environment**
 * Streaming Enabled
 * Map and Transform
 * Drag and Drop Design UI
