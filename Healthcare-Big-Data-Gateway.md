@@ -1,4 +1,4 @@
-# Healthcare Big Data Gateway / 医疗健康大数据网关
+# Unified Healthcare Big Data Gateway / 医疗健康大数据网关
 ### Base Function
 * Light-weight Interface Engine
 * Cloud/IaaS and On-Premise Mode 
@@ -21,6 +21,15 @@
 * Connect to Database and Data Lake
 * Data Quality
 * Record Deduplicating Enabled
+
+***
+# Architecture
+## Mirth Connect Archiecture
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/mirthconnect-architecture.png" align="left" width="1024" height="512">
+## Unified Interface Engine Archiecture
+<img src="https://github.com/fastrivertech/kuaihe/blob/master/images/unified-interface-engine-architecture.jpg" align="left" width="1024" height="512">
+
+
 
 ***
 # References
