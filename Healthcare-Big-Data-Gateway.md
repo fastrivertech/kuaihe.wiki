@@ -10,10 +10,11 @@ Healthcare Big Data Gateway / 医疗健康大数据网关
 * High Availablity and Scalability
 * Open Architecture / Sdk
 
+***
 * Auto-Map / Semi-Auto Map FHIR and IHE
 
+***
 * Data Quality
 * Record Deduplicating Enabled
-
 
 
