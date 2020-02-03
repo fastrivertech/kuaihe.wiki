@@ -26,12 +26,12 @@
 # Architecture
 ## Mirth Connect Archiecture
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/mirthconnect-architecture.png" align="left" width="1024" height="512">
-<br>
-<br>
+<br/>
+<br/>
 
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/mirthchannel-architecture.jpg" align="left" width="1024" height="512">
-<br>
-<br>
+<br/>
+<br/>
 
 ## Unified Interface Engine Archiecture
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/unified-interface-engine-architecture.jpg" align="left" width="1024" height="512">
