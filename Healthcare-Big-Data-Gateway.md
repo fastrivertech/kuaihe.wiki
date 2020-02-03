@@ -10,10 +10,12 @@ Healthcare Big Data Gateway / 医疗健康大数据网关
 * High Availablity and Scalability
 * Open Architecture / Sdk
 
-***
 * Auto-Map / Semi-Auto Map FHIR and IHE
+* Healthcare Protocols: HL7®v2, HL7®v3, HL7® FHIR®, CCD/CCDA, NCPDP, X12, IHE Profiles, DICOM
+* Formats: JSON, XML, Binary, Delimited and Legacy Formats
+* Wire Protocols: HTTP/S, SOAP, REST, File, FTP, SFTP, FTPS, SQL Interface 
 
-***
+* To Database and Data Lake
 * Data Quality
 * Record Deduplicating Enabled
 
