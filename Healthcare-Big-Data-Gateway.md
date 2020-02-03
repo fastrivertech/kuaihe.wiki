@@ -24,6 +24,7 @@
 
 ***
 # References
+* [Mirth Community](http://www.mirthproject.org/community/forums/index.php?s=e29ee5bf6d18446341647a8cfdc967d2)
 * [IHE on FHIR - 1](https://healthcaresecprivacy.blogspot.com/2017/01/ihe-on-fhir.html)
 * [IHE on FHIR - 2](https://healthcaresecprivacy.blogspot.com/2017/08/ihe-on-fhir-stu3.html)
 * [Mobile Access to Health Documents (MHD)](https://wiki.ihe.net/index.php/MHD_Status)
