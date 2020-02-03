@@ -26,8 +26,8 @@
 # Architecture
 ## Mirth Connect Archiecture
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/mirthconnect-architecture.png" align="left" width="1024" height="512">
- <br />
- <br />
+ &emsp<br/>
+ &ensp<br/>
 
 <img src="https://github.com/fastrivertech/kuaihe/blob/master/images/mirthchannel-architecture.jpg" align="left" width="1024" height="512">
  <br />
