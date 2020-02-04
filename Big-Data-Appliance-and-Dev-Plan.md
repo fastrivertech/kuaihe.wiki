@@ -39,6 +39,10 @@ Up to 18 hosts
 * Multi-purpose Built or Purpose Built or Domain-specific Solutions For different sectors
 * FastRiver FHIR-Based Healthcare Data Repository
 
+# Distributed SQL for Big Data
+* [Prestodb](https://prestodb.io/)
+* [Splice Machine](https://splicemachine.com/)
+
 # References
 * [Oracle Big Data Appliance](https://www.oracle.com/engineered-systems/big-data-appliance/)
 * [Oracle Exadata Database Machine](https://www.oracle.com/engineered-systems/exadata/)
