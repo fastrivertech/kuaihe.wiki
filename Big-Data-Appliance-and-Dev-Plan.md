@@ -42,6 +42,8 @@ Up to 18 hosts
 # Distributed SQL for Big Data
 * [Prestodb](https://prestodb.io/)
 * [Splice Machine](https://splicemachine.com/)
+* [Splice Machine Competitors and Alternatives](https://www.trustradius.com/products/splice-machine/competitors) 
+* [Splice Machine Competitors](https://craft.co/splice-machine/competitors)
 
 # References
 * [Oracle Big Data Appliance](https://www.oracle.com/engineered-systems/big-data-appliance/)
