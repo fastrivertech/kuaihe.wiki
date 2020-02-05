@@ -127,5 +127,7 @@ Lifecycle of Data Quality
 * [A Heterogeneous Field Matching Method for Record Linkage](https://www.isi.edu/integration/people/michelso/paps/icdm2005.pdf)
 ### MDM and Big Data 
 * [Expanding Master Data Management with Big Data](https://www.dataversity.net/expanding-master-data-management-with-big-data/)
-
+### Address Data Quality
+* [Melissa Data](https://www.melissa.com/)
+* [Address Doctor](https://www.informatica.com/products/data-quality/data-as-a-service/address-verification.html)
 
