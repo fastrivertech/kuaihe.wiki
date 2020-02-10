@@ -51,6 +51,9 @@ Lifecycle of Data Quality
 * [国外顶级数据治理平台](https://cloud.tencent.com/developer/news/357288)
 * [微软收购BlueTalon](http://www.cniteyes.com/archives/35289)
 
+### Data Integration Vendors
+[Magic Quadrant for Data Integration Tools](https://www.gartner.com/doc/reprints?id=1-1OEPSKYP&ct=190820&st=sb)
+
 ### Master Data Management Vendors
 * Informatica MDM
 * Orchestra Networks EBX
