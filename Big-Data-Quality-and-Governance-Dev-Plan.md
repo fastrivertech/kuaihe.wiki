@@ -22,6 +22,11 @@
 * Addressing
 * More Advanced Features
 
+### Technical Stacks
+* Apache NetBeans 11.2 (https://netbeans.apache.org/)
+* Oracle Java 13 or OpenJDK 13 (https://openjdk.java.net/projects/jdk/) 
+* Jaspersoft® Studio CE and JasperReports® Library CE v6.11.0 (https://community.jaspersoft.com/)
+
 ### References 
 * [Sun Master Data Management Suite Primer](https://docs.oracle.com/cd/E19509-01/820-5699/index.html)
 * [Mural MDM](https://github.com/mural-mdm)
