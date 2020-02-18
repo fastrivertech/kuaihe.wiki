@@ -134,3 +134,13 @@ Lifecycle of Data Quality
 * [Melissa Data](https://www.melissa.com/)
 * [Address Doctor](https://www.informatica.com/products/data-quality/data-as-a-service/address-verification.html)
 
+### Data Quality: Moving Forward
+* [5 Data Integration Challenges](https://searchdatamanagement.techtarget.com/feature/5-data-integration-challenges-and-how-to-overcome-them?src=6026483&asrc=EM_ERU_123669967&utm_content=eru-rd2-control&utm_medium=EM&utm_source=ERU&utm_campaign=20200217_ERU%20Transmission%20for%2002/17/2020%20(UserUniverse:%20676117))
+* Data Quality AS A Service
+* High Data Volume
+* Different Streaming Sources
+* AI/MI
+
+ 
+
+
