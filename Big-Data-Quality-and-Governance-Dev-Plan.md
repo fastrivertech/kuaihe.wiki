@@ -10,7 +10,7 @@
 * Pricing     
 
 ### Fast River DQ/DG 2.0 (6 months)
-* Cloud
+* Data Quality AS A Service / DQAAS Cloud
 * UI
 * AI
 
