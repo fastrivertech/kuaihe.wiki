@@ -23,7 +23,7 @@
 * Public Data Quality APIs
 * Terminology Support
 * Addressing
-* More Advanced Features
+* More Augmented Features
 
 ### Technical Stacks
 * Apache NetBeans 11.2 (https://netbeans.apache.org/)
