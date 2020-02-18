@@ -15,9 +15,12 @@
 * AI
 
 ### Fast River DQ/DG 3.0 (6 months)
+* High Big Data Volumes
+* A Variety of Big Data Formats
+* Different Streaming Data Sources
 * Support Spark and HDFS
 * Support Machine Learning
-* API
+* Public Data Quality APIs
 * Terminology Support
 * Addressing
 * More Advanced Features
