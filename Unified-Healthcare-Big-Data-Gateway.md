@@ -43,6 +43,7 @@
 * [IHE on FHIR - 2](https://healthcaresecprivacy.blogspot.com/2017/08/ihe-on-fhir-stu3.html)
 * [Mobile Access to Health Documents (MHD)](https://wiki.ihe.net/index.php/MHD_Status)
 * [Updates of Profiles to FHIR](https://wiki.ihe.net/index.php/Updates_of_Profiles_to_FHIR_DSTU2) 
+* [IPF Open eHealth Integration Platform](https://oehf.github.io/ipf-docs/)
 
 ***
 # Interface Engines 
