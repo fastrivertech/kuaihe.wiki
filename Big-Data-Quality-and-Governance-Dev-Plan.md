@@ -26,9 +26,12 @@
 * More Augmented Features
 
 ### Technical Stacks
-* Apache NetBeans 11.2 (https://netbeans.apache.org/)
-* Oracle Java 13 or OpenJDK 13 (https://openjdk.java.net/projects/jdk/) 
+* Apache NetBeans 11.3 (https://netbeans.apache.org/)
+* Design Time Java 1.8.0 U241
+* Oracle Java 13.0.2 or OpenJDK 13 (https://openjdk.java.net/projects/jdk/) 
 * Jaspersoft® Studio CE and JasperReports® Library CE v6.11.0 (https://community.jaspersoft.com/)
+* Apache Derby 10.12.1.1 (Need to upgrade to Apache Derby 10.15.1.3)
+* Eclipse GlassFish 5.1.0 and Apache Tomcat 9.0.33 (No need for DQ 1.0)
 
 ### References 
 * [Sun Master Data Management Suite Primer](https://docs.oracle.com/cd/E19509-01/820-5699/index.html)
