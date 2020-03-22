@@ -2,6 +2,8 @@
 
 FHIR Mobile Gateway is a mobile enablement application that any consumers can access to patient healthcare records by using FHIR standard APIs. 
 
+![FHIR Mobile Gateway Dataflow Diagram](https://github.com/fastrivertech/kuaihe/blob/master/images/fhir-gateway.PNG)
+
 
 ## Reference
 * [ADHA FHIR Gateway (Mobile)](https://developer.digitalhealth.gov.au/products/fhirr-gateway)
