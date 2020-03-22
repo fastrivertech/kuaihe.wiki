@@ -1,9 +1,10 @@
-# FHIR Mobile Gateway / 基于FHIR标准的移动医疗网关 
+## FHIR Mobile Gateway / 基于FHIR标准的移动医疗网关 
 
 FHIR Mobile Gateway is a mobile enablement application that any consumers can access to patient healthcare records by using FHIR standard APIs. 
 
 
-* [ADHA FHIR Gatewat (Mobile)](https://developer.digitalhealth.gov.au/products/fhirr-gateway)
+## Reference
+* [ADHA FHIR Gateway (Mobile)](https://developer.digitalhealth.gov.au/products/fhirr-gateway)
 * [C-CDA on FHIR Implementation Guide](http://hl7.org/fhir/us/ccda)
 * [Open Source CDA R2 CCD Converter to FHIR](https://github.com/amida-tech/ccd-fhir)
 * [FHIR vs CDA](https://1up.health/blog/post/2018-01-15-fhir-vs-cda/)
