@@ -1,1 +1,0 @@
-FHIR-Based Mobile Gateway
