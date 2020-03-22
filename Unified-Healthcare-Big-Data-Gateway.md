@@ -50,7 +50,7 @@
 * [Mirth Connect: FHIR Connector Extension 3.6](http://www.mirthcorp.com/community/wiki/pages/viewpage.action?pageId=36504815)
 * [Mirth Connect:HL7 V2.x to FHIR COnversions](http://www.mirthcorp.com/community/wiki/display/mirth/HL7+v2.x+to+FHIR+Conversions)
 * [FHIR Connector Implementation Using Mirth: HL7 Standard Data Exchange](https://dzone.com/articles/fhir-connector-implementation-using-mirth-hl7-stan)
-* [Mirth Connect: Getting and Installing](h)ttp://www.mirthcorp.com/community/wiki/pages/viewpage.action?pageId=36504828)
+* [Mirth Connect: Getting and Installing](http://www.mirthcorp.com/community/wiki/pages/viewpage.action?pageId=36504828)
 
 ***
 # Interface Engines 
