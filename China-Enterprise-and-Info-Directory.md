@@ -31,6 +31,9 @@ http://www.nhc.gov.cn/xxgk/pages/wsbzsearch.jsp
 HIT专家网
 https://www.hit180.com
 
+中国医学装备协会
+http://www.yxzb.org.cn/
+
 2019中国卫生信息技术/健康医疗大数据应用交流大会暨软硬件与健康医疗产品展览会将于6月19日-21日在陕西西安举行 
 https://www.hit180.com/35597.html
 
@@ -40,5 +43,6 @@ https://www.sumhs.edu.cn/13/e2/c1323a201698/page.htm
 卫生健康标准网
 http://wsbz.nhc.gov.cn/wsbzw/
 
-
+01-国家医疗健康信息区域卫生信息互联互通标准化成熟度测评方案(2017年版).pdf
+https://max.book118.com/html/2018/0517/166850822.shtm
 
