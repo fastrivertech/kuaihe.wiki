@@ -45,6 +45,14 @@ Up to 18 hosts
 * [Splice Machine Competitors and Alternatives](https://www.trustradius.com/products/splice-machine/competitors) 
 * [Splice Machine Competitors](https://craft.co/splice-machine/competitors)
 
+# China Bid Data Platform  
+* [柏睿数据](http://www.boraydata.cn/)
+* [睿帆科技](http://www.inforefiner.com/home/index/index/id/2.html)
+* [TiDB](https://pingcap.com/en/)
+* [创意信息](https://www.troy.cn/)
+* [优刻得](https://www.ucloud.cn/)
+* [中国企业服务榜单](http://www.boraydata.cn/index.php?c=content&a=show&id=282)
+
 # References
 * [Oracle Big Data Appliance](https://www.oracle.com/engineered-systems/big-data-appliance/)
 * [Oracle Exadata Database Machine](https://www.oracle.com/engineered-systems/exadata/)
