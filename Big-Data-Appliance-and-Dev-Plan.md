@@ -45,7 +45,7 @@ Up to 18 hosts
 * [Splice Machine Competitors and Alternatives](https://www.trustradius.com/products/splice-machine/competitors) 
 * [Splice Machine Competitors](https://craft.co/splice-machine/competitors)
 
-# China Bid Data Platform  
+# China Big Data Platform  
 * [柏睿数据](http://www.boraydata.cn/)
 * [睿帆科技](http://www.inforefiner.com/home/index/index/id/2.html)
 * [TiDB](https://pingcap.com/en/)
