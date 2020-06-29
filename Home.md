@@ -30,9 +30,13 @@
 5. 阿里Ali Enterprise Email
 6. zoom.cn Video Conference
 
-
-
-
+# Paper References
+* [美国卫生与公共服务部（HHS）发布互联互通互操作历史性最终法规](https://mp.weixin.qq.com/s/gSZ87a2vC8YaDK9u6u-IUQ)
+* [HL7 FHIR互操作标准的现状和实践浅谈](https://mp.weixin.qq.com/s/Dd47ssdwMIZOcU4gxUH3sA)
+* [企业主患者索引解析：理论、产品和实践（上）](https://mp.weixin.qq.com/s/quUobAJ1sEubLxx98IpuXg)
+* [企业主患者索引解析：理论、产品和实践（下）](https://mp.weixin.qq.com/s/VMHRZCVozHJg7n-iPBGfjA)
+* [FHIR and Touchstone Virtual Training Classes](https://mp.weixin.qq.com/s/1WHNF1F6l3dd9cejEEswZQ)
+* [基于FHIR的互联互通标准研究](https://mp.weixin.qq.com/s/VR3p0uSoKxoNOzN-AIidLw)
 
 
 
