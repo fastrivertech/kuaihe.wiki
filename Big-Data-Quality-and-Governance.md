@@ -1,14 +1,14 @@
 ### DQ/DG Overview
-Dimensions of Data Quality\n
+Dimensions of Data Quality<br>
 ![Dimensions of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-dimensions.jpg)
 
-Steps of Data Quality
+Steps of Data Quality<br>
 ![Steps of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-steps.png)
 
-Lifecycle of Data Quality
+Lifecycle of Data Quality<br>
 ![Lifecycle of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-lifecycle.png)
 
-Patient Demographic Data Quality Framework
+Patient Demographic Data Quality Framework<br>
 [Patient Demographic Data Quality Framework](https://www.healthit.gov/playbook/pddq-framework/introduction/)
 
 ### DQ/DG Market
