@@ -5,6 +5,8 @@ Steps of Data Quality
 ![Steps of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-steps.png)
 Lifecycle of Data Quality
 ![Lifecycle of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-lifecycle.png)
+Patient Demographic Data Quality Framework
+![Patient Demographic Data Quality Framework](https://www.healthit.gov/playbook/pddq-framework/introduction/)
 
 ### DQ/DG Market
 * [Data Quality Tools Market](https://www.gartner.com/reviews/market/data-quality-tools)
