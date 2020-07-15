@@ -1,5 +1,5 @@
 ### DQ/DG Overview
-Dimensions of Data Quality[br]
+Dimensions of Data Quality\n
 ![Dimensions of Data Quality](https://github.com/fastrivertech/kuaihe/blob/master/images/data-quality-dimensions.jpg)
 
 Steps of Data Quality
