@@ -48,7 +48,7 @@
 # Mirth Connect (NextGen)
 * [Mirth Community](http://www.mirthproject.org/community/forums/index.php?s=e29ee5bf6d18446341647a8cfdc967d2)
 * [Mirth Connect: FHIR Connector Extension 3.6](http://www.mirthcorp.com/community/wiki/pages/viewpage.action?pageId=36504815)
-* [Mirth Connect:HL7 V2.x to FHIR COnversions](http://www.mirthcorp.com/community/wiki/display/mirth/HL7+v2.x+to+FHIR+Conversions)
+* [Mirth Connect:HL7 V2.x to FHIR Conversions](http://www.mirthcorp.com/community/wiki/display/mirth/HL7+v2.x+to+FHIR+Conversions)
 * [FHIR Connector Implementation Using Mirth: HL7 Standard Data Exchange](https://dzone.com/articles/fhir-connector-implementation-using-mirth-hl7-stan)
 * [Mirth Connect: Getting and Installing](http://www.mirthcorp.com/community/wiki/pages/viewpage.action?pageId=36504828)
 
