@@ -1,4 +1,4 @@
-# Unified Healthcare Big Data Gateway / 医疗健康大数据网关
+# Unified Healthcare Big Data Gateway
 ### Base Function
 * Light-weight Interface Engine
 * Cloud/IaaS and On-Premise Mode 
