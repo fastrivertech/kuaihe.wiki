@@ -53,8 +53,8 @@ ONC Patient Demographic Data Quality Framework<br>
 * Datattoo
 * Cloudera Enterprise
 * Datum
-* [国外顶级数据治理平台](https://cloud.tencent.com/developer/news/357288)
-* [微软收购BlueTalon](http://www.cniteyes.com/archives/35289)
+* [Data Governance Platforms](https://cloud.tencent.com/developer/news/357288)
+* [BlueTalon](http://www.cniteyes.com/archives/35289)
 
 ### Data Integration Vendors
 [Magic Quadrant for Data Integration Tools](https://www.gartner.com/doc/reprints?id=1-1OEPSKYP&ct=190820&st=sb)
@@ -71,7 +71,7 @@ ONC Patient Demographic Data Quality Framework<br>
 * Profisee
 * Enterworks
 * AllSight
-* Ataccama
+* Atacama
 * Dell Boomi
 * Information Builders Omni-Gen
 * Magnitude MDM (Kalido)
@@ -98,32 +98,9 @@ ONC Patient Demographic Data Quality Framework<br>
 * [Open Source Data Quality and Profiling](https://sourceforge.net/projects/dataquality/)
 * [Google Refine 2.0](https://www.dataqualitypro.com/google-refine-2-0-open-source-data-quality-data-integration-tool/)
 
-### 中国数据治理市场
-* [数据管理能力成熟度评估模型](http://www.cesi.cn/201905/5107.html)
-* [2015-2025年中国大数据管理平台行业市场需求预测及未来发展趋势报告](https://www.chyxx.com/research/201904/734469.html)
-* [2020-2025年中国数据治理行业市场调查研究及发展前景预测报告](http://www.china1baogao.com/report/20181228/6689627.html)
-* [关于大数据治理的研究与分析](https://www.yonghongtech.com/plus/view.php?aid=15720)
-* [李伟：做好数据治理 更快更好地推进数字化转型](http://www.xinhuanet.com/fortune/2019-12/02/c_1125298138.htm)
-* [国内外数据治理研究进展：内涵、要素、模型与框架](http://www.cssn.cn/glx_tsqbx/201806/t20180625_4395879.shtml)
-
-### 中国数据治理企业
-* 明略数据
-* 华为数据治理
-* 普元信息技术股份有限公司
-* 杭州世平信息科技有限公司
-* [亿信华辰](https://www.esensoft.com/industry-news/data-governance-2168.html)
-* [石竹软件](http://www.carnation.com.cn/news_show.php?id=95&type_news=0&menuid=3)
-* [浩鲸科技](http://en.iwhalecloud.com/zh/article/610.html)
-* [东方国信](https://www.bonc.com.cn/big-data-plat)
-* [东软慧鼎数据治理产品](https://www.neusoft.com/cn/products/2403/)
-* [杭州数梦工场科技有限公司](http://www.dtdream.com/govern/index.jhtml)
-* [吉林省锐迅信息技术股份有限公司](http://www.rexen.com.cn/REXEN-DGP.html)
-* [上海软中](http://www.softline.sh.cn/Projects/DataAceshujuzhilipin.html)
-* [上海罗盘数据治理产品](http://www.wcompass.com/Content.aspx?Info_Id=100187)
-
 ### Meetings and Conferences
 * [MDM & Data Governance Summit By The MDM Institute](http://www.tcdii.com/)
-* [数据质量管理国际峰会 (2019第三届)](http://www.dqmis.com/2019/)
+* [Data Quality Management International Summit 2019](http://www.dqmis.com/2019/)
 
 ### Machine Learning for Data Quality
 * [Using Machine Learning for Data Quality By Talend](https://www.talend.com/blog/2017/03/20/machine-learning-impact-data-quality-matching-transfered/)
